@@ -17,4 +17,9 @@ This will create a second GCC installation (that includes OpenMP) located in you
 CXX = g++-7
 ```
 That is, just add "-7" after "g++".
-Now save the change and enter ` make all install` while in the GaKCo/src directory. An executable named "GaKCo" should now be located in your GaKCo/bin directory.
+Now save the change and enter:
+```
+    $ make clean
+    $ make all install
+```
+An executable named "GaKCo" should now be located in your GaKCo/bin directory.
