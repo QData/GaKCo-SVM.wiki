@@ -1,4 +1,3 @@
-## Troubleshooting
 ### For Mac Users
 Compiling GaKCo requires the OpenMP library, which is not always included with clang (we compile with g++, which usually references clang on Macs). To successfully install GaKCo it may be necessary to do the following:
 First check if your machine has Homebrew installed:
