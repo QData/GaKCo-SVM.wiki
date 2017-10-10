@@ -23,3 +23,8 @@ Now save the change and enter:
     $ make all install
 ```
 An executable named "GaKCo" should now be located in your GaKCo/bin directory.
+
+Finally, it may be necessary to install the Command Line Tools package (e.g., if you get an error saying something like "stdio.h not found.":
+```
+    $ xcode-select --install
+```
